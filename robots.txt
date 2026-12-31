@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://credit-note-generator.github.io/sitemap.xml
